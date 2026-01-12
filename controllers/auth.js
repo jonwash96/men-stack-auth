@@ -50,8 +50,6 @@ router.post('/sign-in', async (req, res) => {
     req.session.save(() => {
         res.redirect('/')
     });
-
-    res.redirect('/');
 })
 
 router.get('/sign-out', async (req,res) => {
